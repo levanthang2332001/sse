@@ -1,0 +1,29 @@
+{
+  "name": "mcp-sse-server",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "MCP Server with SSE transport",
+  "main": "sse.ts",
+  "scripts": {
+    "dev": "tsx watch sse.ts",
+    "start": "tsx sse.ts",
+    "build": "echo 'No build step needed'",
+    "test": "tsx test-client.ts",
+    "inspector": "npx -y @modelcontextprotocol/inspector tsx sse.ts",
+    "deploy:railway": "railway up",
+    "deploy:render": "git push render main",
+    "deploy:fly": "fly deploy"
+  },
+  "keywords": ["mcp", "sse", "server", "model-context-protocol"],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.22.0",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.22.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "tsx": "^4.19.2"
+  }
+}
